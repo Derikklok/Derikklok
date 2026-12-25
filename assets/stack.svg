@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Tech stack: backend Java, Spring, Go, .NET, Node.js; frontend React, Next.js, TypeScript, Tailwind, HTML, CSS; mobile React Native; cloud and DevOps AWS, Docker, Vercel, Git, GitHub; databases PostgreSQL, MySQL, MongoDB, Supabase; tools Postman, VS Code, IntelliJ, Figma.">
+  <rect width="1200" height="620" fill="#ffffff"/>
+
+  <text x="44" y="104" font-family="Impact, 'Arial Black', sans-serif" font-size="96" fill="#000000">TECH STACK</text>
+  <rect x="514" y="82" width="22" height="22" fill="#FF4A00"/>
+  <text x="1154" y="100" text-anchor="end" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1.2" fill="#000000">06 CATEGORIES / 25 TOOLS</text>
+
+  <!-- 01 BACKEND (orange) -->
+  <rect x="46" y="140" width="362" height="210" fill="#FF4A00" stroke="#000000" stroke-width="2"/>
+  <text x="68" y="176" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1" fill="#000000">01 /</text>
+  <text x="68" y="226" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#000000">BACKEND</text>
+  <rect x="68" y="242" width="318" height="2" fill="#000000"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="0.4" fill="#000000">
+    <text x="68" y="281">JAVA / SPRING / GO</text>
+    <text x="68" y="310">.NET / NODE.JS</text>
+  </g>
+  <text x="68" y="333" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#000000">↗</text>
+
+  <!-- 02 FRONTEND -->
+  <rect x="419" y="140" width="362" height="210" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="441" y="176" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1" fill="#FF4A00">02 /</text>
+  <text x="441" y="226" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#000000">FRONTEND</text>
+  <rect x="441" y="242" width="318" height="2" fill="#000000"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="0.4" fill="#000000">
+    <text x="441" y="281">REACT<tspan fill="#FF4A00"> / </tspan>NEXT.JS<tspan fill="#FF4A00"> / </tspan>TYPESCRIPT</text>
+    <text x="441" y="310">TAILWIND<tspan fill="#FF4A00"> / </tspan>HTML<tspan fill="#FF4A00"> / </tspan>CSS</text>
+  </g>
+  <text x="441" y="333" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FF4A00">↗</text>
+
+  <!-- 03 MOBILE -->
+  <rect x="792" y="140" width="362" height="210" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="814" y="176" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1" fill="#FF4A00">03 /</text>
+  <text x="814" y="226" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#000000">MOBILE</text>
+  <rect x="814" y="242" width="318" height="2" fill="#000000"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="0.4" fill="#000000">
+    <text x="814" y="281">REACT NATIVE</text>
+  </g>
+  <text x="814" y="333" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FF4A00">↗</text>
+
+  <!-- 04 CLOUD & DEVOPS -->
+  <rect x="46" y="361" width="362" height="210" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="68" y="397" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1" fill="#FF4A00">04 /</text>
+  <text x="68" y="447" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#000000">CLOUD &amp; DEVOPS</text>
+  <rect x="68" y="463" width="318" height="2" fill="#000000"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="0.4" fill="#000000">
+    <text x="68" y="502">AWS<tspan fill="#FF4A00"> / </tspan>DOCKER<tspan fill="#FF4A00"> / </tspan>VERCEL</text>
+    <text x="68" y="531">GIT<tspan fill="#FF4A00"> / </tspan>GITHUB<tspan fill="#FF4A00"> / </tspan>ACTIONS</text>
+  </g>
+  <text x="68" y="554" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FF4A00">↗</text>
+
+  <!-- 05 DATABASES -->
+  <rect x="419" y="361" width="362" height="210" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="441" y="397" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1" fill="#FF4A00">05 /</text>
+  <text x="441" y="447" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#000000">DATABASES</text>
+  <rect x="441" y="463" width="318" height="2" fill="#000000"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="0.4" fill="#000000">
+    <text x="441" y="502">POSTGRESQL<tspan fill="#FF4A00"> / </tspan>MYSQL</text>
+    <text x="441" y="531">MONGODB<tspan fill="#FF4A00"> / </tspan>SUPABASE</text>
+  </g>
+  <text x="441" y="554" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FF4A00">↗</text>
+
+  <!-- 06 TOOLS -->
+  <rect x="792" y="361" width="362" height="210" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="814" y="397" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1" fill="#FF4A00">06 /</text>
+  <text x="814" y="447" font-family="Impact, 'Arial Black', sans-serif" font-size="38" fill="#000000">TOOLS</text>
+  <rect x="814" y="463" width="318" height="2" fill="#000000"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="0.4" fill="#000000">
+    <text x="814" y="502">POSTMAN<tspan fill="#FF4A00"> / </tspan>VS CODE</text>
+    <text x="814" y="531">INTELLIJ<tspan fill="#FF4A00"> / </tspan>FIGMA</text>
+  </g>
+  <text x="814" y="554" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FF4A00">↗</text>
+</svg>

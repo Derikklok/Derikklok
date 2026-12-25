@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="What I focus on: scalable backend services, accessible frontend experiences, clean maintainable code.">
+  <rect width="1200" height="340" fill="#000000"/>
+
+  <text x="44" y="96" font-family="Impact, 'Arial Black', sans-serif" font-size="76" fill="#ffffff">WHAT I FOCUS ON</text>
+  <rect x="574" y="77" width="20" height="20" fill="#FF4A00"/>
+  <text x="1154" y="92" text-anchor="end" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="1.2" fill="#8f8f8f">THREE PRINCIPLES / EVERY PROJECT</text>
+
+  <rect x="407" y="126" width="1" height="190" fill="#2a2a2a"/>
+  <rect x="780" y="126" width="1" height="190" fill="#2a2a2a"/>
+
+  <!-- 01 -->
+  <text x="46" y="184" font-family="Impact, 'Arial Black', sans-serif" font-size="44" fill="#FF4A00">01</text>
+  <text x="380" y="184" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#FF4A00">↗</text>
+  <g font-family="'Arial Black', Arial, sans-serif" font-weight="900" font-size="21" fill="#ffffff">
+    <text x="46" y="224">SCALABLE BACKEND</text>
+    <text x="46" y="252">SERVICES</text>
+  </g>
+  <g font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="0.4" fill="#a3a3a3">
+    <text x="46" y="286">SERVICES THAT STAY FAST</text>
+    <text x="46" y="307">AT ANY SCALE.</text>
+  </g>
+
+  <!-- 02 -->
+  <text x="425" y="184" font-family="Impact, 'Arial Black', sans-serif" font-size="44" fill="#FF4A00">02</text>
+  <text x="760" y="184" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#FF4A00">↗</text>
+  <g font-family="'Arial Black', Arial, sans-serif" font-weight="900" font-size="21" fill="#ffffff">
+    <text x="425" y="224">ACCESSIBLE FRONTEND</text>
+    <text x="425" y="252">EXPERIENCES</text>
+  </g>
+  <g font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="0.4" fill="#a3a3a3">
+    <text x="425" y="286">INTERFACES THAT WORK</text>
+    <text x="425" y="307">FOR EVERYONE.</text>
+  </g>
+
+  <!-- 03 -->
+  <text x="798" y="184" font-family="Impact, 'Arial Black', sans-serif" font-size="44" fill="#FF4A00">03</text>
+  <text x="1154" y="184" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#FF4A00">↗</text>
+  <g font-family="'Arial Black', Arial, sans-serif" font-weight="900" font-size="21" fill="#ffffff">
+    <text x="798" y="224">CLEAN, MAINTAINABLE</text>
+    <text x="798" y="252">CODE</text>
+  </g>
+  <g font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="0.4" fill="#a3a3a3">
+    <text x="798" y="286">CODE THAT'S EASY TO READ,</text>
+    <text x="798" y="307">TEST AND SHIP.</text>
+  </g>
+</svg>

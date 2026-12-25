@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Stop shipping boring software. Let's build something different — email Sachin.">
+  <rect width="1200" height="400" fill="#000000"/>
+
+  <g font-family="Impact, 'Arial Black', sans-serif" font-size="134" fill="#ffffff" letter-spacing="-1">
+    <text x="44" y="172">STOP SHIPPING</text>
+    <text x="44" y="298">BORING SOFTWARE.</text>
+  </g>
+
+  <text x="46" y="353" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13" letter-spacing="0.6" fill="#b5b5b5">STAND OUT. BREAK RULES. BUILD SOMETHING ICONIC.</text>
+
+  <!-- orange CTA -->
+  <rect x="760" y="324" width="394" height="58" fill="#FF4A00"/>
+  <text x="782" y="358" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" letter-spacing="0.5" fill="#000000">LET'S BUILD SOMETHING DIFFERENT</text>
+  <text x="1122" y="359" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#000000">↗</text>
+</svg>
