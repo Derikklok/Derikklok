@@ -1,7 +1,7 @@
 <!-- SACHIN PITIGALA — SOFTWARE ENGINEER — BRUTALIST PROFILE -->
 
 <div>
-  <img src="assets/hero.svg" width="100%" alt="Sachin Pitigala — Software Engineer. I don't build average."/>
+  <a href="https://sachin-pitigala.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Sachin Pitigala — Software Engineer. I don't build average. Building reliable, well-tested web applications on the JVM and JavaScript stacks. Based in Sri Lanka. Open to work."/></a>
   <img src="assets/services.svg" width="100%" alt="What I do: 01 Backend and APIs, 02 Web development, 03 Mobile apps, 04 Cloud and DevOps."/>
   <a href="mailto:sachinfmrc@gmail.com"><img src="assets/statement.svg" width="100%" alt="Stop shipping boring software. Let's build something different — email Sachin."/></a>
   <img src="assets/stack.svg" width="100%" alt="Tech stack — backend: Java, Spring, Go, .NET, Node.js; frontend: React, Next.js, TypeScript, Tailwind, HTML, CSS; mobile: React Native; cloud and DevOps: AWS, Docker, Vercel, Git, GitHub; databases: PostgreSQL, MySQL, MongoDB, Supabase; tools: Postman, VS Code, IntelliJ, Figma."/>
