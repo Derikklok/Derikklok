@@ -1,211 +1,105 @@
-<!-- iOS Style Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9500,50:FF6B00,100:FF3B30&height=180&section=header&text=Sachin%20Pitigala&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20Developer%20•%20Software%20Engineer&descAlignY=52&descSize=16"/>
-
-<!-- iOS Style Profile Card -->
 <div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=500&size=22&pause=1000&color=FF9500&center=true&vCenter=true&random=false&width=600&lines=Building+Scalable+Enterprise+Applications;Crafting+Beautiful+User+Experiences;Architecting+Cloud-Native+Solutions;Hello+World!+Welcome+to+my+Profile+%F0%9F%91%8B)](https://git.io/typing-svg)
-
+  <img src="https://img.shields.io/badge/Sachin%20Pitigala-Software%20Engineer-1d4ed8?style=for-the-badge&labelColor=0f172a" alt="Sachin Pitigala — Software Engineer"/>
 </div>
+
+<p align="center">
+  Building reliable, well-tested web applications on the JVM and JavaScript stacks.<br/>
+  Based in Sri Lanka · Open to collaboration
+</p>
+
+<br/>
 
 <div align="center">
   <a href="https://github.com/Derikklok?tab=followers">
-    <img src="https://img.shields.io/github/followers/derikklok?style=for-the-badge&logo=github&logoColor=white&labelColor=FF9500&color=FF6B00" alt="followers"/>
+    <img src="https://img.shields.io/github/followers/derikklok?label=Followers&style=for-the-badge&labelColor=0f172a&color=1d4ed8&logo=github" alt="Followers"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=derikklok&style=for-the-badge&color=FF9500&labelColor=1c1c1e" alt="Profile Views"/>
-  <img src="https://img.shields.io/badge/Status-Available-34C759?style=for-the-badge&labelColor=1c1c1e"/>
 </div>
 
 <br/>
-
----
-
-<!-- About Me Section - Clean Design -->
-<div align="center">
-  
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
-
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=FF9500&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Sachin+Pitigala+%F0%9F%91%8B;Full+Stack+Developer;Building+Digital+Experiences" alt="Intro"/>
+## About me
 
-<br/>
-<br/>
-
-<!-- Info Cards Row -->
-<img src="https://img.shields.io/badge/💼-Full_Stack_Developer-FF9500?style=for-the-badge&labelColor=1c1c1e"/>
-&nbsp;
-<img src="https://img.shields.io/badge/🌍-Sri_Lanka-FF6B00?style=for-the-badge&labelColor=1c1c1e"/>
-&nbsp;
-<img src="https://img.shields.io/badge/✨-Available-34C759?style=for-the-badge&labelColor=1c1c1e"/>
-
-<br/>
-<br/>
-
-<!-- Description -->
-<p>
-  <samp>
-    I'm passionate about crafting beautiful, scalable web applications.<br/>
-    Specialized in modern full-stack technologies with a focus on clean code and great UX.
-  </samp>
+<p align="center">
+  I'm Sachin, a software engineer from Sri Lanka. I build maintainable,<br/>
+  well-tested web applications—primarily on the JVM and JavaScript stacks—<br/>
+  with a focus on clean code, accessible interfaces, and shipping software that works.
 </p>
 
 <br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!-- 🌐 PORTFOLIO SHOWCASE CARD -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-
-<a href="https://sachin-pitigala.vercel.app/">
-  <img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-1c1c1e?style=for-the-badge"/>
-</a>
-
 <br/>
 
-<a href="https://sachin-pitigala.vercel.app/">
-  <img src="https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-FF9500?style=for-the-badge&logoColor=white" height="45"/>
-</a>
+## Tech stack
 
-<br/>
-<br/>
+<p align="center"><i>Tools I use to build software</i></p>
 
-<a href="https://sachin-pitigala.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/🎨_Interactive_Design-1c1c1e?style=flat-square&labelColor=FF9500">
-    <img src="https://img.shields.io/badge/🎨_Interactive_Design-1c1c1e?style=flat-square&labelColor=FF9500"/>
-  </picture>
-</a>
-&nbsp;
-<a href="https://sachin-pitigala.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/⚡_Fast_Performance-1c1c1e?style=flat-square&labelColor=FF6B00">
-    <img src="https://img.shields.io/badge/⚡_Fast_Performance-1c1c1e?style=flat-square&labelColor=FF6B00"/>
-  </picture>
-</a>
-&nbsp;
-<a href="https://sachin-pitigala.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/✨_Modern_UI-1c1c1e?style=flat-square&labelColor=34C759">
-    <img src="https://img.shields.io/badge/✨_Modern_UI-1c1c1e?style=flat-square&labelColor=34C759"/>
-  </picture>
-</a>
+<div align="center">
 
-<br/>
-<br/>
+<p><b>Backend</b></p>
+<img src="https://skillicons.dev/icons?i=java,spring,go,dotnet,nodejs&theme=dark" alt="Backend: Java, Spring, Go, .NET, Node.js"/>
 
-<a href="https://sachin-pitigala.vercel.app/">
-  <img src="https://img.shields.io/badge/sachin--pitigala.vercel.app-Click_to_Visit_→-FF9500?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1c1c1e"/>
-</a>
+<p><b>Frontend</b></p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,html,css&theme=dark" alt="Frontend: React, Next.js, TypeScript, Tailwind, HTML, CSS"/>
 
-<br/>
+<p><b>Mobile</b></p>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" alt="Mobile: React"/>
+<img src="https://img.shields.io/badge/React%20Native-1c1c1e?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
 
-<a href="https://sachin-pitigala.vercel.app/">
-  <img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-1c1c1e?style=for-the-badge"/>
-</a>
+<p><b>Cloud &amp; DevOps</b></p>
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github&theme=dark" alt="Cloud & DevOps: AWS, Docker, Vercel, Git, GitHub"/>
 
-<br/>
-<br/>
+<p><b>Databases</b></p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=dark" alt="Databases: PostgreSQL, MongoDB, MySQL, Supabase"/>
 
-<!-- Social Links -->
-<a href="https://www.linkedin.com/in/sachin-pitigala-8267742ba/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:sachinfmrc@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FF6B00?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p><b>Tools</b></p>
+<img src="https://skillicons.dev/icons?i=postman,vscode,idea,figma&theme=dark" alt="Tools: Postman, VS Code, IntelliJ, Figma"/>
 
 </div>
 
 <br/>
+<br/>
 
----
+## Currently focused on
 
-<!-- Tech Stack - iOS App Grid Style -->
 <div align="center">
-  
-## 🛠️ Tech Stack
-
-<i>Technologies I work with</i>
-
+  <img src="https://img.shields.io/badge/Scalable%20backend%20services-1d4ed8?style=for-the-badge&labelColor=0f172a" alt="Scalable backend services"/><br/>
+  <img src="https://img.shields.io/badge/Accessible%20frontend%20experiences-1d4ed8?style=for-the-badge&labelColor=0f172a" alt="Accessible frontend experiences"/><br/>
+  <img src="https://img.shields.io/badge/Clean%2C%20maintainable%20code-1d4ed8?style=for-the-badge&labelColor=0f172a" alt="Clean, maintainable code"/>
 </div>
 
 <br/>
+<br/>
 
 <div align="center">
-
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,go,dotnet,nestjs,nodejs&theme=dark" />
-</p>
-
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass,html,css,js,ts&theme=dark" />
-</p>
-
-### 📱 Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" />
-  <img src="https://img.shields.io/badge/React_Native-1c1c1e?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
-
-### ☁️ Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github&theme=dark" />
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark" />
-</p>
-
-### 🧰 Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=postman,vscode,idea,figma&theme=dark" />
-</p>
-
+  <a href="https://sachin-pitigala.vercel.app/">
+    <img src="https://img.shields.io/badge/Explore%20my%20portfolio-7c3aed?style=for-the-badge&labelColor=0f172a&color=7c3aed&logo=vercel" height="40" alt="Explore my portfolio"/>
+  </a>
 </div>
 
 <br/>
+<br/>
 
----
+## Get in touch
 
-
-<!-- Contact - iOS Contact Card Style -->
 <div align="center">
-  
-## 📬 Get In Touch
-
-<i>Feel free to reach out for collaborations or just a friendly chat</i>
-
-<br/>
-<br/>
-
-<a href="https://www.linkedin.com/in/sachin-pitigala-8267742ba/">
-  <img src="https://img.shields.io/badge/LinkedIn-FF9500?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://github.com/Derikklok">
-  <img src="https://img.shields.io/badge/GitHub-1c1c1e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-&nbsp;
-<a href="mailto:sachinfmrc@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FF6B00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/sachin-pitigala-8267742ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=0f172a&color=0A66C2&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Derikklok">
+    <img src="https://img.shields.io/badge/GitHub-1d4ed8?style=for-the-badge&labelColor=0f172a&color=1d4ed8&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="mailto:sachinfmrc@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sachinfmrc@gmail.com-1d4ed8?style=for-the-badge&labelColor=0f172a&color=1d4ed8&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </div>
 
 <br/>
-
----
-
-
+<br/>
 
 <div align="center">
-  
-<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&size=14&pause=1000&color=FF9500&center=true&vCenter=true&random=false&width=500&lines=Thanks+for+visiting!+Have+a+great+day!+%E2%9C%A8" alt="Footer"/>
-
-**Made with 🧡 by Sachin Pitigala**
-
+  <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&size=14&pause=1000&color=64748b&center=true&vCenter=true&random=false&width=500&lines=Thanks+for+visiting!" alt="Footer"/>
+  <br/>
+  <span>Made with 🧡 by Sachin Pitigala</span>
 </div>
